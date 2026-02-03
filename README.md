@@ -43,7 +43,103 @@
   </details>
 </div>
 
-This repository contains code samples and demos which use the [Agent2Agent (A2A) Protocol](https://goo.gle/a2a).
+Este repositorio contiene ejemplos de código y demos que utilizan el [Protocolo Agent2Agent (A2A)](https://goo.gle/a2a).
+
+## 📂 Estructura del Repositorio
+
+```
+a2a-samples-fadoua/
+├── workshop/          # 🎓 Tutorial y ejemplos del protocolo A2A
+│   ├── agents/       # Agentes de ejemplo (streaming_agent, etc.)
+│   ├── demos/        # Scripts de demostración y pruebas
+│   └── docs/         # Documentación paso a paso
+│
+├── blog_system/      # 📝 Proyecto completo: Sistema de Blog con A2A + MCP
+│   ├── agents/       # blog_agent, workio_agent
+│   ├── client/       # Clientes de prueba
+│   ├── orchestrator/ # Coordinador A2A
+│   └── README.md     # Documentación del proyecto
+│
+└── README.md         # Este archivo
+```
+
+## 🚀 Quick Start
+
+### Workshop - Tutorial A2A
+
+El directorio [workshop/](workshop/) contiene material educativo y ejemplos del protocolo A2A:
+
+```bash
+# Ver documentación del workshop
+cd workshop
+cat README.md
+
+# Iniciar un agente de ejemplo
+cd agents/streaming_agent
+python -m streaming_agent
+```
+
+**📚 Recursos del Workshop:**
+- [README_TUTORIAL.md](workshop/README_TUTORIAL.md) - Tutorial completo
+- [docs/](workshop/docs/) - Guías paso a paso
+- [demos/](workshop/demos/) - Scripts de prueba
+
+### Blog System - Proyecto Completo
+
+El directorio [blog_system/](blog_system/) contiene una implementación completa de un sistema de blog usando A2A y MCP:
+
+```bash
+# Ver documentación del blog system
+cd blog_system
+cat README.md
+
+# Iniciar el sistema completo
+python run_all.py
+```
+
+**🏗️ Arquitectura:**
+- **A2A Orchestrator**: Coordinador central
+- **Blog Agent**: Gestión de posts y contenido
+- **WorkIO Agent**: Integración con Microsoft 365 (MCP)
+
+## 🎯 Propósito de cada Directorio
+
+### 📚 Workshop
+**Para:** Aprender el protocolo A2A
+**Incluye:**
+- Agentes simples de ejemplo
+- Tutoriales paso a paso
+- Scripts de prueba y demostración
+- Documentación educativa
+
+**Ideal para:** Comenzar con A2A, entender conceptos básicos
+
+### 🏢 Blog System
+**Para:** Ver una implementación real y completa
+**Incluye:**
+- Arquitectura multi-agente
+- Integración con servicios externos (Microsoft 365)
+- Orquestador A2A
+- Cliente completo con UI
+
+**Ideal para:** Implementar proyectos reales, patrones avanzados
+
+## 📖 Aprendizaje Recomendado
+
+1. **Empezar con Workshop**
+   - Leer [workshop/README_TUTORIAL.md](workshop/README_TUTORIAL.md)
+   - Ejecutar demos simples
+   - Entender conceptos básicos de A2A
+
+2. **Explorar Blog System**
+   - Estudiar la arquitectura
+   - Ver cómo se coordinan múltiples agentes
+   - Entender integración con MCP
+
+3. **Crear tu Propio Proyecto**
+   - Usar el workshop como referencia
+   - Aplicar patrones del blog system
+   - Experimentar con nuevos agentes
 
 ## Related Repositories
 
@@ -54,6 +150,10 @@ This repository contains code samples and demos which use the [Agent2Agent (A2A)
 ## Contributing
 
 Contributions welcome! See the [Contributing Guide](CONTRIBUTING.md).
+
+---
+
+**Nota**: Este es un fork personal con fines educativos. Para el proyecto oficial, visita [a2aproject/a2a-samples](https://github.com/a2aproject/a2a-samples).
 
 ## Getting help
 
